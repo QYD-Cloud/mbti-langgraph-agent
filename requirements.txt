@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+langgraph
+langgraph-checkpoint
+chromadb
+sentence-transformers
+neo4j
+transformers
+torch
+requests
+httpx
+jinja2
+python-multipart
+Pillow
+aiohttp
