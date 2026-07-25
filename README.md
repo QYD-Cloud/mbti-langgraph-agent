@@ -44,3 +44,4 @@
 │
 ▼
 Web 响应 (JSON → 雷达图/策略溯源/可点击回复)
+![系统主界面](https://github.com/QYD-Cloud/mbti-langgraph-agent/blob/main/screenshots/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-05-22%20194803.png?raw=true)
